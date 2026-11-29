@@ -1,6 +1,6 @@
 {
   "name": "proper-web-storage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Type-safe, failure-explicit, Either-based wrapper around the Web Storage API",
   "keywords": [
     "web-storage",
