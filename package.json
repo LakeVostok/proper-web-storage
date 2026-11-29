@@ -1,0 +1,62 @@
+{
+  "name": "proper-web-storage",
+  "version": "0.1.0",
+  "description": "Type-safe, failure-explicit, Either-based wrapper around the Web Storage API",
+  "keywords": [
+    "web-storage",
+    "localstorage",
+    "sessionstorage",
+    "storage",
+    "either",
+    "codec",
+    "typescript",
+    "functional"
+  ],
+  "homepage": "https://github.com/LakeVostok/proper-web-storage#readme",
+  "bugs": {
+    "url": "https://github.com/LakeVostok/proper-web-storage/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LakeVostok/proper-web-storage.git"
+  },
+  "license": "ISC",
+  "author": "LakeVostok (https://github.com/LakeVostok)",
+  "type": "module",
+  "main": "./dist/webStorage.js",
+  "types": "./dist/webStorage.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/webStorage.d.ts",
+      "default": "./dist/webStorage.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "tsc": "tsc --noEmit",
+    "check": "npm run tsc && npm t && npm run lint",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run check",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "eslint": "^10.16.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  },
+  "peerDependencies": {
+    "either-lite": "^1.0.2",
+    "enumbra": "^1.0.0"
+  }
+}
